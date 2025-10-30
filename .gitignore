@@ -40,6 +40,7 @@ coverage/
 
 # Documentation files
 docs/
+WARP.md
 
 # NPM packages (if publishing)
 package-lock.json # If not using yarn
