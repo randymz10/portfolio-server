@@ -1,0 +1,54 @@
+# Node.js
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Production build files
+dist/
+build/
+.next/ # Next.js build output
+out/ # Exported Next.js static files
+
+# Temporary files
+tmp/
+.tmp/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# Test coverage reports
+coverage/
+
+# Documentation files
+docs/
+
+# NPM packages (if publishing)
+package-lock.json # If not using yarn
+yarn.lock # If not using npm
+
+# Other common files
+*.orig
+*.swp
+*.swo
+
+# Uploads or user-generated content
+uploads/
