@@ -33,7 +33,7 @@ app.post("/api/email/send", async (req: Request, res: Response) => {
     Message: ${body.message}`;
 
     const { messageId } = await transporter.sendMail({
-      to: "randymunozrv@gmail.com",
+      to: process.env.EMAIL_RECEIVER,
       subject: "Message from portfolio",
       text: message,
     });
@@ -41,7 +41,6 @@ app.post("/api/email/send", async (req: Request, res: Response) => {
     if (!messageId) throw new Error("The email cannot be sended");
 
     return res.status(200).json({ message: "Email sended sucessfully" });
-
   } catch (error) {
     console.log(error);
     res
