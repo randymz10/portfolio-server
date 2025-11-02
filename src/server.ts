@@ -5,7 +5,7 @@ import morgan from "morgan";
 import "dotenv/config";
 
 import type { emailBody } from "./interfaces.js";
-import transporter from "./config/nodemailer.ts";
+import transporter from "./config/nodemailer.js";
 
 const PORT = process.env.PORT || 3000;
 

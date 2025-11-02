@@ -45,7 +45,9 @@
     "moduleResolution": "nodenext",
     "esModuleInterop": true,
     "allowJs": true,
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    // "allowImportingTsExtensions": true,
+    // "noEmit": true
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules"]
